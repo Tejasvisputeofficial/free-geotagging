@@ -1,0 +1,6 @@
+{
+  "name": "GeoSnap Studio",
+  "description": "Geotag photos and write EXIF details with Gemini",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

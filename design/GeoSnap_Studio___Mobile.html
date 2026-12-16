@@ -1,0 +1,285 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GeoSnap Studio — Mobile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2a15b8ac43dd4f22===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#005230',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#146C43',
+        'light-on-primary-container': '#98EAB7',
+        'light-secondary': '#B6152E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D93343',
+        'light-on-secondary-container': '#FFFBFF',
+        'light-tertiary': '#782E35',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#96454B',
+        'light-on-tertiary-container': '#FFCCCD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF4',
+        'light-on-background': '#181D19',
+        'light-surface': '#F7FAF4',
+        'light-surface-dim': '#D7DBD5',
+        'light-surface-bright': '#F7FAF4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5EE',
+        'light-surface-container': '#EBEFE9',
+        'light-surface-container-high': '#E5E9E3',
+        'light-surface-container-highest': '#E0E4DE',
+        'light-on-surface': '#181D19',
+        'light-surface-variant': '#DBE5DB',
+        'light-on-surface-variant': '#3F4941',
+        'light-outline': '#6F7A71',
+        'light-outline-variant': '#BFC9BF',
+        'light-inverse-surface': '#2D312E',
+        'light-inverse-on-surface': '#EEF2EC',
+        'light-inverse-primary': '#86D8A5',
+        'dark-primary': '#86D8A5',
+        'dark-on-primary': '#00391F',
+        'dark-primary-container': '#146C43',
+        'dark-on-primary-container': '#98EAB7',
+        'dark-secondary': '#FFB3B2',
+        'dark-on-secondary': '#680013',
+        'dark-secondary-container': '#A80226',
+        'dark-on-secondary-container': '#FFB2B1',
+        'dark-tertiary': '#FFB3B5',
+        'dark-on-tertiary': '#5B1820',
+        'dark-tertiary-container': '#96454B',
+        'dark-on-tertiary-container': '#FFCCCD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101411',
+        'dark-on-background': '#E0E4DE',
+        'dark-surface': '#101411',
+        'dark-surface-dim': '#101411',
+        'dark-surface-bright': '#363A36',
+        'dark-surface-container-lowest': '#0B0F0C',
+        'dark-surface-container-low': '#181D19',
+        'dark-surface-container': '#1C211D',
+        'dark-surface-container-high': '#272B27',
+        'dark-surface-container-highest': '#313632',
+        'dark-on-surface': '#E0E4DE',
+        'dark-surface-variant': '#3F4941',
+        'dark-on-surface-variant': '#BFC9BF',
+        'dark-outline': '#89938A',
+        'dark-outline-variant': '#3F4941',
+        'dark-inverse-surface': '#E0E4DE',
+        'dark-inverse-on-surface': '#2D312E',
+        'dark-inverse-primary': '#146C43',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '10px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"Public Sans"', 'sans-serif'],
+        'body': ['"Public Sans"', 'sans-serif'],
+        'label': ['"Public Sans"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&amp;family=Outfit:wght@600;700&amp;family=Public+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Compact Mobile Header -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-20">
+      <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">pin_drop</span>
+          </div>
+          <div>
+            <h1 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">GeoSnap Studio</h1>
+          </div>
+        </div>
+
+        <!-- COMPONENT: chip-with-icon -->
+        <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container shrink-0">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">GPS Ready</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Single-Column Stacked 3-Step Flow -->
+    <main class="flex-1 px-gutter-lg py-gutter-lg pb-28 flex flex-col gap-gutter-lg">
+
+      <!-- Step 1: Photo -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <div>
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">1. Photo</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">big-sur-overlook.jpg · 3.4 MB</p>
+          </div>
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low shrink-0">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Replace</span>
+          </button>
+        </header>
+
+        <div class="rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBkLSp4lhvSve0iczV-X4zouDsYY-oanXHK_bRDtC8EpFVDGcXYiosb65tPwHSyEYn1rKwgyzjrsh-_X4rHLfIui2phSi_rbqnKY78h6siESq-rr0_ndUfzX-TUirSGrI-osuvuYdAQBX91zG3nX5hOFmfiy4YFVZgH0Nb-ots5iS4FUla6UsfytiDmwZPk9h5WjVI2upaw_bkEZWOx2dc0oj0l8T_I-V_tUQKB-TjV25zCGywL2tgZi6kAb56T" alt="Scenic coastal trailhead overlook in Big Sur, California" class="w-full h-44 object-cover" data-stitch-original-src="05f548a2c551d528===../../images/sample_big_sur_coast.jpg">
+        </div>
+      </article>
+
+      <!-- Step 2: Pin Location -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+        <header>
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">2. Pin Location</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Search or tap the map to drop GPS pin</p>
+        </header>
+
+        <!-- COMPONENT: searchbar-standard -->
+        <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" onsubmit="event.preventDefault();" class="flex items-center w-full bg-light-surface-container-low border border-light-outline-variant rounded-full pl-gutter-lg pr-gutter-xs py-gutter-xs focus-within:border-light-primary focus-within:ring-1 focus-within:ring-light-primary">
+          <input id="mobile-search-input" type="search" aria-label="Search place or address" placeholder="Big Sur, CA..." class="w-full border-0 bg-transparent font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0 p-0">
+          <button type="submit" aria-label="Search location" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary text-light-on-primary shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+          </button>
+        </form>
+
+        <div class="relative w-full h-52 rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9lqT8s5LfTQri5AftxTjJqDJfvnUo8FjKEDlz-MWQ-4H32Kam3W2wI0Fb8BbabLrFv6Q6Hh2gWJp35JSa44p0M_ZpAg0zizYDqzvECOdIzmgM8zFBeu7Nluov1LDBMgWiQTyA63cE7E17IIMfyD9zQzvtCeFpzBuhNt7_bbEtyF1x-WuKV9f-YVtDzkZWbBl40CSY09ze_AsnQw0RtT9oWMrniZCYfXTCXFR2_RkmmlbBcpDXQZadrLX9" alt="Cartographic map of Big Sur coastline" class="w-full h-full object-cover" data-stitch-original-src="f8f84afd6c6b0627===../../images/map_big_sur_tile.jpg">
+          <div class="absolute -translate-x-1/2 -translate-y-full" style="left: 52%; top: 56%;">
+            <div class="w-8 h-8 rounded-full bg-light-surface-container-lowest border-2 border-light-secondary shadow-md flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md text-light-secondary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">location_on</span>
+            </div>
+          </div>
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Center on pin" class="absolute bottom-gutter-sm right-gutter-sm inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant shadow-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">my_location</span>
+          </button>
+        </div>
+
+        <!-- COMPONENT: input-field-icon -->
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs w-full">
+          <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Coordinates (Lat, Lng)</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined text-title-md text-light-secondary absolute left-gutter-md pointer-events-none" aria-hidden="true">location_on</span>
+            <input type="text" value="36.2704, -121.8081" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant pl-10 pr-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface tabular-nums">
+          </div>
+        </label>
+      </article>
+
+      <!-- Step 3: AI Details -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <div>
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">3. AI Details</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Editable EXIF title &amp; tags</p>
+          </div>
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-variant text-light-on-surface shrink-0">
+            <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">auto_awesome</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Gemini AI</span>
+          </button>
+        </header>
+
+        <!-- COMPONENT: input-field-text -->
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs w-full">
+          <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Photo title</span>
+          <input type="text" value="Big Sur Coastal Trailhead Overlook" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">
+        </label>
+
+        <label class="flex flex-col gap-gutter-xs w-full">
+          <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Description</span>
+          <textarea rows="3" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">Sunlit coastal overlook along Highway 1 in Big Sur, California, where rugged cliffs meet Pacific waves.</textarea>
+        </label>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-gutter-xs pl-gutter-md pr-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-on-surface">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">big sur coast</span>
+            <button type="button" aria-label="Remove big sur coast" class="inline-flex items-center justify-center rounded-full p-0.5 text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">close</span>
+            </button>
+          </span>
+          <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-gutter-xs pl-gutter-md pr-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-on-surface">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">pacific overlook</span>
+            <button type="button" aria-label="Remove pacific overlook" class="inline-flex items-center justify-center rounded-full p-0.5 text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">close</span>
+            </button>
+          </span>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">+ Add</span>
+          </button>
+        </div>
+      </article>
+
+    </main>
+
+    <!-- Sticky Bottom Export Bar -->
+    <footer class="fixed bottom-0 left-0 right-0 z-20 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-lg py-gutter-md">
+      <!-- COMPONENT: button-primary -->
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container active:scale-95 transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+        <span class="font-label text-label-lg" data-design-text-token="label-lg">Download Geotagged JPG</span>
+      </button>
+    </footer>
+
+  </div>
+
+
+</body></html>
